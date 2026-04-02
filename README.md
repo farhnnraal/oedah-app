@@ -1,1 +1,5 @@
-# oedah-app
+| Aspek Perbandingan | MESRA (Inovasi Sistem) | Gojek (Layanan GoFood) | Grab (Layanan GrabFood) |
+| :--- | :--- | :--- | :--- |
+| **Jenis Produk** | *Marketplace* pemesanan spesifik terintegrasi bagi UMKM jajanan lokal (khusus area Samarinda). | *Super-app* dengan layanan *on-demand* komprehensif bagi beragam kebutuhan harian ekosistem lokal. | *Everyday-app* skala regional multinasional dengan platform penyedia logistik dan makanan. |
+| **Keunikan Utama** | Menyematkan kemudahan fitur **Kalender Pesanan** spesifik untuk mengatasi bentrok jadwal pada layanan order bermuatan besar (katering acara). | Mengunggulkan besarnya integrasi ekosistem layanan spesifik yang telah sangat lekat pada ritme kehidupan rumah tangga penggunanya. | Memiliki ketangguhan stabilitas antarmuka pengguna disertai reputasi standar keamanan dan loyalitas layanan (GrabRewards) yang populer. |
+| **Spesifikasi Produk** | Antarmuka log kalender manajemen penjadwalan kapasitas *merchant*, berpusat menggaransi transaksi yang bergantung di Hari-H pelaksanaan acara. | Berbasis order ketersediaan kilat/langsung (*point-to-point*) tanpa ada sistem kustomisasi kalender jangka panjang dan disokong integrasi promo GoPay. | Mengandalkan ketepatan pelacakan rute pengiriman paket layanan ream-time cepat dengan integrasi dompet digital dan sistem poin (OVO). |
